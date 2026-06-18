@@ -1,0 +1,64 @@
+form{
+  width: 1170px;
+  margin: auto;
+  display: flex;
+  gap: 20px;
+}
+form input {
+  flex-basis: 70%;
+  margin-left: 30px;
+  height: 40px;
+  background-color: bisque;
+  font-weight: 800;
+}
+form button {
+  flex-basis: 20%;
+}
+.outerdiv{
+  width: 1105px;
+  margin: auto;
+  margin-left: 10px;
+  padding-top: 50px;
+}
+.outerdiv ul {
+  margin: 0px;
+  padding: 0px;
+  list-style: none;
+}
+.outerdiv ul li{
+padding: 10px;
+background-color: #26b29dcf;
+position: relative;
+color: white;
+text-align: left;
+font-size: 25px;
+margin-bottom: 20px;
+}
+
+
+.outerdiv ul li span {
+
+  position:absolute;
+  right: 20px;
+  cursor: pointer;
+}
+
+.completetodo{
+  text-decoration: line-through;
+  color:  red !important;
+  background-color: powderblue !important;
+}
+
+.App {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      rgba(255, 255, 255, 0.3),
+      rgba(255, 255, 255, 0.3)
+    ),
+    url("./assets/image.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
